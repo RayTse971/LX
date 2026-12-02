@@ -18,7 +18,7 @@ Beyond research, I enjoy learning new ideas, collaborating with curious minds, a
 
 个人简介 / About Me
 ------
-现任东南大学网络空间安全学院副研究员，曾入选教育部海外引才专项计划和东南大学-华为“紫金青年学者”，主持国家自然科学基金青年项目和江苏省自然科学基金青年项目等。主要研究方向包括通信感知一体化、无线通信、雷达信号处理、物理层安全和计算机视觉等。在IEEE JSAC、IEEE TSP、IEEE TWC、IEEE TCOM、IEEE TGRS、IEEE TAES、IEEE ICC和IEEE IGARSS 等相关领域权威期刊和会议发表学术论文31篇，其中以第一作者身份发表论文18篇。多次担任IEEE JSAC、IEEE TSP、IEEE JSTSP、IEEE TWC、IEEE TCOM、IEEE TGRS和IEEE TAES 等期刊审稿人。担任2026 IEEE International Conference on Communications (ICC)、2025 IEEE 102nd Vehicular Technology Conference (VTC2025-Fall)的技术程序委员会(Technical Program Committee)成员。担任2026 IEEE Sensor Array and Multichannel Signal Processing (SAM) Special Session的联合主席(Co-Chair)。入选2025 Exemplary Reviewer of IEEE Wireless Communications Letters和《雷达学报》2024-2025年度优秀审稿专家。相关研究成果被纳入IMT-2030（6G）推进组发布的研究报告《6G通信感知一体化协作感知关键技术前沿报告》。
+现任东南大学网络空间安全学院副研究员，曾入选教育部海外引才专项计划和东南大学-华为“紫金青年学者”计划。主持国家自然科学基金青年项目、江苏省自然科学基金青年项目等科研项目。主要研究方向包括通信感知一体化、无线通信、雷达信号处理、物理层安全和计算机视觉。在 IEEE JSAC、IEEE TSP、IEEE TWC、IEEE TCOM 等国际期刊以及 IEEE ICC、IEEE IGARSS 等国际会议上发表学术论文 30 余篇，其中以第一作者身份发表 18 篇。相关研究成果被纳入 IMT-2030（6G）推进组发布的《6G通信感知一体化协作感知关键技术前沿报告》。多次受邀为 IEEE JSAC、IEEE TSP、IEEE JSTSP、IEEE TWC、IEEE TCOM 等期刊审稿。担任 IEEE ICC 2027、IEEE ICC 2026 和 IEEE VTC2025-Fall 技术程序委员会委员，IEEE ISAC 2026 专题分会（Special Session）主席，以及 IEEE SAM 2026 专题分会（Special Session）联合主席。获评 IEEE Wireless Communications Letters 2025 年度优秀审稿人（Exemplary Reviewer）和《雷达学报》2024–2025 年度优秀审稿专家，获 2026 年江苏省网络空间安全学会青年科技奖。
 
 For more info
 ------
