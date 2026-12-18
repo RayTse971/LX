@@ -53,7 +53,7 @@ redirect_from:
 **Conference / 会议论文**
 ------
 
-1. C. Li, L. Chen, Y. Wang, X. Zhang, K. Luo, F. Meng, **L. Xie***, “OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning”, The Fifteenth International Conference on Learning Representations, ICLR 2027, San Francisco, USA, 2027.
+1. C. Li, L. Chen, Y. Wang, X. Zhang, K. Luo, F. Meng, **L. Xie***, “OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning”, The Fifteenth International Conference on Learning Representations (ICLR), San Francisco, USA, 2027.
 
 2. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **L. Xie***, Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems, 2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), Singapore, 2026.
 
