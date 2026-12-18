@@ -40,9 +40,9 @@ redirect_from:
 
 15. **L. Xie**, Z. He, J. Tong, T. Liu, J. Li, and J. Xi, “Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter”, _IEEE Transactions on Geoscience and Remote Sensing_, vol. 60, pp. 1-16, Jan. 2022. 
 
-16. W. Peng, **L. Xie***, J. Shi, T. Gu, and Z. He, “Beampattern Synthesis using Quantized Phase Control via Multi-point Iterative Gradient Descent”, _IEEE Communications Letters_, vol. 26, no. 3, pp. 647-651, March 2022.
+16. W. Peng, **L. Xie**†, J. Shi, T. Gu, and Z. He, “Beampattern Synthesis using Quantized Phase Control via Multi-point Iterative Gradient Descent”, _IEEE Communications Letters_, vol. 26, no. 3, pp. 647-651, March 2022.
 
-17. J. Shi, **L. Xie***, Z. Cheng, Z. He, and W. Zhang, “Angle-Doppler Channel Selection Method for Reduced-Dimension STAP based on Sequential Convex Programming”, _IEEE Communications Letters_, vol. 25, no. 9, pp. 3080-3084, Sept. 2021.
+17. J. Shi, **L. Xie**†, Z. Cheng, Z. He, and W. Zhang, “Angle-Doppler Channel Selection Method for Reduced-Dimension STAP based on Sequential Convex Programming”, _IEEE Communications Letters_, vol. 25, no. 9, pp. 3080-3084, Sept. 2021.
 
 18. **L. Xie**, Z. He, J. Tong, and W. Zhang, “A Recursive Angle-Doppler Channel Selection Method for Reduced-Dimension Space-Time Adaptive Processing”, _IEEE Transactions on Aerospace and Electronic Systems_, vol. 56, no. 5, pp. 3985-4000, Oct. 2020. (<span style="color:red">IEEE TAES Popular Paper</span>🔥)
 
@@ -53,9 +53,9 @@ redirect_from:
 **Conference / 会议论文**
 ------
 
-1. C. Li, L. Chen, Y. Wang, X. Zhang, K. Luo, F. Meng, **L. Xie***, “OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning”, _The Fifteenth International Conference on Learning Representations (ICLR)_, San Francisco, USA, 2027.
+1. C. Li, L. Chen, Y. Wang, X. Zhang, K. Luo, F. Meng, **L. Xie**†, “OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning”, _The Fifteenth International Conference on Learning Representations (ICLR)_, San Francisco, USA, 2027.
 
-2. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **L. Xie***, “Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems”, _2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)_, Singapore, 2026.
+2. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **L. Xie**†, “Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems”, _2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)_, Singapore, 2026.
 
 3. **L. Xie**, G. Shen, G. Li, and L. Chen, “Ergodic Secrecy Rate of Movable Antenna-Aided MIMOME Systems with Statistical ECSI”, _2026 IEEE 14th Sensor Array and Multichannel Signal Processing Workshop (SAM)_, Shenzhen, China, 2026.
 
